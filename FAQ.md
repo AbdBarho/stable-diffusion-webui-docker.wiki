@@ -6,7 +6,7 @@ If [output is a always green image](https://github.com/AbdBarho/stable-diffusion
 
 # Docker build fails
 
-### `CondaError: Downloaded bytes did not match Content-Length`
+### `CondaError: Downloaded bytes did not match Content-Length` or `CondaEnvException: Pip failed, ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE`
 
 This means your internet connection is unstable so the download failed, just try again `docker compose build`
 

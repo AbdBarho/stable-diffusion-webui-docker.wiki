@@ -30,6 +30,8 @@ Will start the app on http://localhost:7860/
 Note: the first start will take some time since other models will be downloaded, these will be cached in the `cache` folder, so next runs are faster.
 
 
+If you face any problems, check the [FAQ page](https://github.com/AbdBarho/stable-diffusion-webui-docker/wiki/FAQ), or [create a new issue](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues).
+
 ## Manual Download
 
 Download the models:

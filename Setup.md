@@ -7,13 +7,13 @@ Download this repo and run:
 ```
 docker compose --profile download up --build
 ```
-This will download all of the required models / files, and validate their integrity.
+This will download all of the required models / files, and validate their integrity. You only have to download the data once (regardless of the UI).
 
 Next, choose which UI you want to run (you can easily change later):
-- `hlky`: The most popular fork, many features, with more on the way, [sd-webui/stable-diffusion-webui](https://github.com/sd-webui/stable-diffusion-webui)
-- `auto`: Another great fork, many features with neat UI, [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
+- `hlky`: The most popular fork, [Repo](https://github.com/sd-webui/stable-diffusion-webui)
+- `auto`: Another great fork, many features with neat UI, [Repo](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 - `auto-cpu`: for users without a GPU.
-- `lstein`: One of the earliest forks, the UI is simple but has a lot of potential, [lstein/stable-diffusion](https://github.com/lstein/stable-diffusion)
+- `lstein`: One of the earliest forks, the UI is simple but has a lot of potential, [Repo](https://github.com/lstein/stable-diffusion)
 
 After the download is done, you can run the UI using:
 ```bash

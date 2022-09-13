@@ -1,4 +1,4 @@
-# Make sure you have the latest version of docker installed
+# Make sure you have the *latest* version of docker installed
 
 TLDR:
 

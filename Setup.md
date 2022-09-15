@@ -8,6 +8,8 @@ docker compose --profile download up --build
 docker compose --profile [ui] up --build
 # where [ui] is one of: auto | auto-cpu | hlky | lstein
 ```
+Then access from http://localhost:7860/
+
 More details:
 
 ## Automatic setup

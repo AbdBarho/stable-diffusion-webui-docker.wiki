@@ -4,7 +4,7 @@ To enable [Textual Inversion](https://github.com/hlky/sd-enable-textual-inversio
 -->
 
 
-### Dockerfile parse error:
+### Dockerfile parse error
 ```
 Error response from daemon: dockerfile parse error line 33: unknown instruction: GIT
 ERROR: Service 'model' failed to build : Build failed

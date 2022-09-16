@@ -34,6 +34,12 @@ You can try forcing plain text auth creds storage by removing line with "credSto
 
 ---
 
+### Running in AWS
+
+You have to use one of AWS's GPU-enabled VMs and their Deep Learning OS images. These have the right divers, the toolkit and all the rest already installed and optimized. [#70](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/70)
+
+---
+
 ### Output is a always green image
 If [output is a always green image](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/9), use `--precision full --no-half`.
 

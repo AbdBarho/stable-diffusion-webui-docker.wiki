@@ -24,7 +24,7 @@ You can try forcing plain text auth creds storage by removing line with "credSto
 
 ---
 
-### Other build errors on windows:
+### Other build errors on windows
 * Make sure:
    * Windows 10 release >= 2021H2 (required for WSL to see the GPU)
    * WSL2 (check with `wsl -l -v`)

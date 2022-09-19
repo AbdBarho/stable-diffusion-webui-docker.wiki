@@ -42,7 +42,7 @@ This means your internet connection is unstable so the download failed, just try
 
 ### Error response from daemon: could not select device driver "nvidia" with capabilities: `[[gpu]]`
 
-Install [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit) [#81](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/81) and restart the docker service
+Install [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#setting-up-nvidia-container-toolkit) and restart the docker service [#81](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/81) 
 
 ---
 

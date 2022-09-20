@@ -12,6 +12,9 @@ Then access from http://localhost:7860/
 
 Unfortunately, AMD GPUs [#63](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/63) and Mac [#35](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/35) are not supported, contributions to add support are very welcome!!!!!!!!!! 
 
+
+If you face any problems, check the [FAQ page](https://github.com/AbdBarho/stable-diffusion-webui-docker/wiki/FAQ), or [create a new issue](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues).
+
 More details:
 
 ## Automatic setup
@@ -43,9 +46,6 @@ Will start the app on http://localhost:7860/. Feel free to try out the different
 
 Note: the first start will take some time since other models will be downloaded, these will be cached in the `cache` folder, so next runs are faster. First time setup might take between 15 minutes and 1 hour depending on your internet connection, other times are much faster, roughly 20 seconds.
 
-
-
-If you face any problems, check the [FAQ page](https://github.com/AbdBarho/stable-diffusion-webui-docker/wiki/FAQ), or [create a new issue](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues).
 
 ## Manual Download
 

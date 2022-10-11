@@ -30,4 +30,5 @@ By default: `--optimized-turbo` is given, which allow you to use this model on a
 
 
 ## `lstein`
-No config at this time!
+ 
+This fork might require a preload to work, see [#72](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/72)

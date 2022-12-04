@@ -18,7 +18,7 @@ Unfortunately, AMD GPUs [#63](https://github.com/AbdBarho/stable-diffusion-webui
 
 If you face any problems, check the [FAQ page](https://github.com/AbdBarho/stable-diffusion-webui-docker/wiki/FAQ), or [create a new issue](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues).
 
-### Info
+### Detailed Steps
 
 Download this repo and run:
 

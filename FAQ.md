@@ -11,6 +11,9 @@ ERROR: Service 'model' failed to build : Build failed
 ```
 Update docker to the latest version, and make sure you are using `docker compose` instead of `docker-compose`. [#16](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/16)
 
+## Unknown Flag `--profile`
+
+Update docker to the latest version, and see [this comment](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/165#issuecomment-1296155667)
 
 ## Output is a always green image
 use `--precision full --no-half`. [#9](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/9)

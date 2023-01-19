@@ -14,12 +14,6 @@ Update docker to the latest version, and see [this comment](https://github.com/A
 ## Output is a always green image
 use `--precision full --no-half`. [#9](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/9)
 
-## CondaError or CondaEnvException
-
-`CondaError: Downloaded bytes did not match Content-Length` or `CondaEnvException: Pip failed, ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE`
-
-This means your internet connection is unstable so the download failed, just try again.
-
 ---
 
 # Linux

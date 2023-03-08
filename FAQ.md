@@ -1,5 +1,7 @@
 # General
 
+Unfortunately, AMD GPUs [#63](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/63) and Mac [#35](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/35) are not supported, contributions to add support are very welcome.
+
 ## Dockerfile parse error
 ```
 Error response from daemon: dockerfile parse error line 33: unknown instruction: GIT

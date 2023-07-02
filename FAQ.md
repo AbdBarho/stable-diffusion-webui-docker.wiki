@@ -2,6 +2,12 @@
 
 Unfortunately, AMD GPUs [#63](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/63) and MacOs [#35](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/35) are not supported, contributions to add support are very welcome.
 
+## `auto` exists with error code 137
+
+This is an indicator that the container does not have enough RAM, you need at least 12GB, recommended 16GB.
+
+You might need to adjust the size of the docker virtual machine RAM depending on your OS.
+
 ## Dockerfile parse error
 ```
 Error response from daemon: dockerfile parse error line 33: unknown instruction: GIT

@@ -6,7 +6,7 @@ Unfortunately, AMD GPUs [#63](https://github.com/AbdBarho/stable-diffusion-webui
 
 This is an indicator that the container does not have enough RAM, you need at least 12GB, recommended 16GB.
 
-You might need to adjust the size of the docker virtual machine RAM depending on your OS.
+You might need to [adjust the size of the docker virtual machine RAM](https://github.com/AbdBarho/stable-diffusion-webui-docker/issues/296#issuecomment-1480318829) depending on your OS.
 
 ## Dockerfile parse error
 ```

@@ -2,7 +2,7 @@ Assuming you [setup everything correctly](https://github.com/AbdBarho/stable-dif
 ```bash
 docker compose --profile [ui] up --build
 ```
-where `[ui]` is one of `invoke`, `auto`, `auto-cpu`, `comfy`, or `comfy-cpu`.
+where `[ui]` is one of `auto`, `auto-cpu`, `comfy`, or `comfy-cpu`.
 
 ### Mounts
 
